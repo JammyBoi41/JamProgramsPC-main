@@ -74,7 +74,7 @@ span {
 .Fitness2-title::after {
     text-align: center;
     position: absolute;
-    content: 'Summer 2023';
+    content: 'Summer 2025';
     width: 100%;
     height: 100%;
     left: 0;
@@ -84,7 +84,7 @@ span {
 .Airplanes-title::after {
     text-align: center;
     position: absolute;
-    content: 'Spring 2023';
+    content: 'Summer 2024';
     width: 100%;
     height: 100%;
     left: 0;
@@ -94,7 +94,7 @@ span {
 .Wildfire-title::after {
     text-align: center;
     position: absolute;
-    content: 'Spring 2023';
+    content: 'Summer 2023';
     width: 100%;
     height: 100%;
     left: 0;
